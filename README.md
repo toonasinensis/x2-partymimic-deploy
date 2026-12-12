@@ -1,4 +1,6 @@
-# X2 Ultra · PartyMimic Sim2Sim
+# X2 Ultra · PartyMimic 部署
+
+**RoboJuDo-Plus 入口**　[安装、状态切换与上机检查](robojudo_plus/README.md)。在此目录运行 `bash setup_robojudo.sh` 和 `bash run_robojudo.sh sim` 即可验证整套切换。下方保留独立的单策略播放器。
 
 用 MuJoCo 和 ONNX Runtime 运行 X2 Ultra 的固定头部 29 关节策略。仓库包含 v005 第 10,000 轮 EMA 策略、直行参考、机器人模型和 AimDK ROS 2 控制器源码。单机器人仿真可直接从 Git 克隆运行，无需下载训练数据或安装 ROS。
 
