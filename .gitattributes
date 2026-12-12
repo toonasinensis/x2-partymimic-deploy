@@ -1,0 +1,4 @@
+*.STL binary
+*.onnx binary
+*.npz binary
+*.sh text eol=lf
